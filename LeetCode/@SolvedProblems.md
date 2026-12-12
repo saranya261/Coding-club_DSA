@@ -17,16 +17,15 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 9 | 12-11-2026 | Find Missing Elements | #3731 | Easy | Array / Hash Set | [View](FindMissingElements3731.md) |
 | 10 | 14-11-2026 | Max Consecutive Ones | #485 | Easy | Array / Counting | [View](MaxConsecutiveOnes485.md) |
 | 11 | 14-11-2026 | Third Maximum Number | #414 | Easy | Array / Top-K Tracking | [View](ThirdMaximumNumber414.md) |
+| 12 | 12-12-2026 | Contains Duplicate | #217 | Easy | Array / Hash Set | [View](ContainsDuplicate217.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---|
-| Total Problems Solved | 11 |
-| Easy | 9 |
+| Total Problems Solved | 12 |
+| Easy | 10 |
 | Medium | 2 |
 | Hard | 0 |
 
 ---
-
-*Keep updating this tracker whenever a new problem is solved.*
