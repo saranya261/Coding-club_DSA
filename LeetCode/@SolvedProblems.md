@@ -19,13 +19,14 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 11 | 14-11-2026 | Third Maximum Number | #414 | Easy | Array / Top-K Tracking | [View](ThirdMaximumNumber414.md) |
 | 12 | 12-12-2026 | Contains Duplicate | #217 | Easy | Array / Hash Set | [View](ContainsDuplicate217.md) |
 | 13 | 12-12-2026 | Longest Consecutive Sequence | #128 | Medium | Array / Hash Set | [View](LongestConsecutiveSequence128.md) |
+| 14 | 12-12-2026 | Find All Numbers Disappeared in an Array | #448 | Easy | Array / Index Marking | [View](FindAllNumbersDisappeared448.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---|
-| Total Problems Solved | 13 |
-| Easy | 10 |
+| Total Problems Solved | 14 |
+| Easy | 11 |
 | Medium | 3 |
 | Hard | 0 |
 
