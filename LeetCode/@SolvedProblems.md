@@ -22,12 +22,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 14 | 12-12-2026 | Find All Numbers Disappeared in an Array | #448 | Easy | Array / Index Marking | [View](FindAllNumbersDisappeared448.md) |
 | 15 | 12-12-2026 | Concatenation of Array | #1929 | Easy | Array / Basics | [View](ConcatenationOfArray1929.md) |
 | 16 | 12-12-2026 | Shuffle the Array | #1470 | Easy | Array / Basics | [View](ShuffleTheArray1470.md) |
+| 17 | 12-12-2026 | Richest Customer Wealth | #1672 | Easy | Array / Basics | [View](RichestCustomerWealth1672.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---|
-| Total Problems Solved | 16 |
-| Easy | 13 |
+| Total Problems Solved | 17 |
+| Easy | 14 |
 | Medium | 3 |
 | Hard | 0 |
