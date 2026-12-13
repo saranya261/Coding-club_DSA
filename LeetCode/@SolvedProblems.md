@@ -26,12 +26,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 18 | 12-12-2026 | Find Numbers with Even Number of Digits | #1295 | Easy | Array / Digit Counting / Mathematics | [View](FindNumbersWithEvenNumberOfDigits1295.md) |
 | 19 | 12-12-2026 | Kids With the Greatest Number of Candies | #1431 | Easy | Array / Basics | [View](KidsWithGreatestNumberOfCandies1431.md) |
 | 20 | 12-12-2026 | Number of Good Pairs | #1512 | Easy | Array / Hash Map / Frequency Counting | [View](NumberOfGoodPairs1512.md) |
+| 21 | 13-12-2026 | How Many Numbers Are Smaller Than the Current Number | #1365 | Easy | Array / Frequency Counting / Prefix Sum | [View](HowManyNumbersAreSmaller1365.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 20 |
-| Easy | 17 |
+| Total Problems Solved | 21 |
+| Easy | 18 |
 | Medium | 3 |
 | Hard | 0 |
