@@ -29,12 +29,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 21 | 13-12-2026 | How Many Numbers Are Smaller Than the Current Number | #1365 | Easy | Array / Frequency Counting / Prefix Sum | [View](HowManyNumbersAreSmaller1365.md) |
 | 22 | 13-12-2026 | Neither Minimum nor Maximum | #2733 | Easy | Array / Basics | [View](NeitherMinimumNorMaximum2733.md) |
 | 23 | 13-12-2026 | Move Zeroes | #283 | Easy | Array / Two Pointers | [View](MoveZeroes283.md) |
+| 24 | 13-12-2026 | Remove Duplicates from Sorted Array | #26 | Easy | Array / Two Pointers | [View](RemoveDuplicatesFromSortedArray26.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 23 |
-| Easy | 20 |
+| Total Problems Solved | 24 |
+| Easy | 21 |
 | Medium | 3 |
 | Hard | 0 |
