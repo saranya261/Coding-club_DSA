@@ -30,12 +30,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 22 | 13-12-2026 | Neither Minimum nor Maximum | #2733 | Easy | Array / Basics | [View](NeitherMinimumNorMaximum2733.md) |
 | 23 | 13-12-2026 | Move Zeroes | #283 | Easy | Array / Two Pointers | [View](MoveZeroes283.md) |
 | 24 | 13-12-2026 | Remove Duplicates from Sorted Array | #26 | Easy | Array / Two Pointers | [View](RemoveDuplicatesFromSortedArray26.md) |
+| 25 | 13-12-2026 | Remove Element | #27 | Easy | Array / Two Pointers | [View](RemoveElement27.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 24 |
-| Easy | 21 |
+| Total Problems Solved | 25 |
+| Easy | 22 |
 | Medium | 3 |
 | Hard | 0 |
