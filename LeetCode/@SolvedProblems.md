@@ -10,7 +10,7 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 2 | 03-11-2026 | Minimum Value to Get Positive Step by Step Sum | #1413 | Easy | Array / Prefix Sum | [View](MinimumValue1413.md) |
 | 3 | 03-11-2026 | Left and Right Sum Differences | #2574 | Easy | Array / Prefix Sum | [View](LeftRightSumDifferences2574.md) |
 | 4 | 03-11-2026 | Sum of All Odd Length Subarrays | #1588 | Easy | Array / Contribution Technique | [View](SumOfAllOddLengthSubarrays1588.md) |
-| 5 | 04-11-2026 | K Radius Subarray Averages | #2090 | Medium | Array / Sliding Window | [View](KRadiusSubarrayAverages2090.md) |
+| 5 | 04-11-2026 | K Radius Subarray Averages | #2090 | Medium | Array / Sliding Window | [View](KRadiusSubarrayAverages.md) |
 | 6 | 08-11-2026 | Two Sum | #1 | Easy | Array / Hash Map | [View](TwoSum1.md) |
 | 7 | 10-11-2026 | Find Pivot Index | #724 | Easy | Array / Prefix Sum | [View](PivotIndex724.md) |
 | 8 | 10-11-2026 | Maximum Sum Circular Subarray | #918 | Medium | Array / Kadane's Algorithm | [View](MaximumSumCircularSubarray918.md) |
@@ -31,12 +31,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 23 | 13-12-2026 | Move Zeroes | #283 | Easy | Array / Two Pointers | [View](MoveZeroes283.md) |
 | 24 | 13-12-2026 | Remove Duplicates from Sorted Array | #26 | Easy | Array / Two Pointers | [View](RemoveDuplicatesFromSortedArray26.md) |
 | 25 | 13-12-2026 | Remove Element | #27 | Easy | Array / Two Pointers | [View](RemoveElement27.md) |
+| 26 | 14-12-2026 | Remove Duplicates from Sorted Array II | #80 | Medium | Array / Two Pointers | [View](RemoveDuplicatesFromSortedArrayII80.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 25 |
+| Total Problems Solved | 26 |
 | Easy | 22 |
-| Medium | 3 |
+| Medium | 4 |
 | Hard | 0 |
