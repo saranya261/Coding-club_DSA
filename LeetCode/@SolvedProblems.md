@@ -35,12 +35,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 27 | 15-12-2026 | Duplicate Zeros | #1089 | Easy | Array / Two Pointers / In-place Modification | [View](DuplicateZeros1089.md) |
 | 28 | 15-12-2026 | Replace Elements with Greatest Element on Right Side | #1299 | Easy | Array / In-place Tricks / Reverse Traversal | [View](ReplaceElements1299.md) |
 | 29 | 15-12-2026 | Sort Array By Parity | #905 | Easy | Array / In-place Tricks / Two Pointers | [View](SortArrayByParity905.md) |
+| 30 | 15-12-2026 | Sort Array By Parity II | #922 | Easy | Array / Two Pointers | [View](SortArrayByParityII922.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 29 |
-| Easy | 25 |
+| Total Problems Solved | 30 |
+| Easy | 26 |
 | Medium | 4 |
 | Hard | 0 |
