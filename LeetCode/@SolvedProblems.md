@@ -33,12 +33,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 25 | 13-12-2026 | Remove Element | #27 | Easy | Array / Two Pointers | [View](RemoveElement27.md) |
 | 26 | 14-12-2026 | Remove Duplicates from Sorted Array II | #80 | Medium | Array / Two Pointers | [View](RemoveDuplicatesFromSortedArrayII80.md) |
 | 27 | 15-12-2026 | Duplicate Zeros | #1089 | Easy | Array / Two Pointers / In-place Modification | [View](DuplicateZeros1089.md) |
+| 28 | 15-12-2026 | Replace Elements with Greatest Element on Right Side | #1299 | Easy | Array / In-place Tricks / Reverse Traversal | [View](ReplaceElements1299.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 27 |
-| Easy | 23 |
+| Total Problems Solved | 28 |
+| Easy | 24 |
 | Medium | 4 |
 | Hard | 0 |
