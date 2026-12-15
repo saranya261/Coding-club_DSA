@@ -32,12 +32,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 24 | 13-12-2026 | Remove Duplicates from Sorted Array | #26 | Easy | Array / Two Pointers | [View](RemoveDuplicatesFromSortedArray26.md) |
 | 25 | 13-12-2026 | Remove Element | #27 | Easy | Array / Two Pointers | [View](RemoveElement27.md) |
 | 26 | 14-12-2026 | Remove Duplicates from Sorted Array II | #80 | Medium | Array / Two Pointers | [View](RemoveDuplicatesFromSortedArrayII80.md) |
+| 27 | 15-12-2026 | Duplicate Zeros | #1089 | Easy | Array / Two Pointers / In-place Modification | [View](DuplicateZeros1089.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 26 |
-| Easy | 22 |
+| Total Problems Solved | 27 |
+| Easy | 23 |
 | Medium | 4 |
 | Hard | 0 |
