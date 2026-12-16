@@ -42,12 +42,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 34 | 16-12-2026 | Monotonic Array | #896 | Easy | Array / Traversal / Checking Array Properties | [View](MonotonicArray896.md) |
 | 35 | 16-12-2026 | Valid Mountain Array | #941 | Easy | Array / Traversal / Checking Array Properties | [View](ValidMountainArray941.md) |
 | 36 | 16-12-2026 | Check if Array Is Sorted and Rotated | #1752 | Easy | Array / Traversal / Checking Array Properties | [View](CheckIfArrayIsSortedAndRotated1752.md) |
+| 37 | 17-12-2026 | Check If N and Its Double Exist | #1346 | Easy | Array / Hash Set | [View](CheckIfNAndItsDoubleExist1346.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 36 |
-| Easy | 30 |
+| Total Problems Solved | 37 |
+| Easy | 31 |
 | Medium | 6 |
 | Hard | 0 |
