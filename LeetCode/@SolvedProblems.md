@@ -43,12 +43,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 35 | 16-12-2026 | Valid Mountain Array | #941 | Easy | Array / Traversal / Checking Array Properties | [View](ValidMountainArray941.md) |
 | 36 | 16-12-2026 | Check if Array Is Sorted and Rotated | #1752 | Easy | Array / Traversal / Checking Array Properties | [View](CheckIfArrayIsSortedAndRotated1752.md) |
 | 37 | 17-12-2026 | Check If N and Its Double Exist | #1346 | Easy | Array / Hash Set | [View](CheckIfNAndItsDoubleExist1346.md) |
+| 38 | 17-12-2026 | Height Checker | #1051 | Easy | Array / Sorting | [View](HeightChecker1051.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 37 |
-| Easy | 31 |
+| Total Problems Solved | 38 |
+| Easy | 32 |
 | Medium | 6 |
 | Hard | 0 |
