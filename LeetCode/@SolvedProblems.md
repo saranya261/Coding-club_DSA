@@ -39,12 +39,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 31 | 15-12-2026 | Rearrange Array Elements by Sign | #2149 | Medium | Array / Two Pointers / Extra Space | [View](RearrangeArrayElementsBySign2149.md) |
 | 32 | 15-12-2026 | Rotate Array | #189 | Medium | Array / Reversal Algorithm | [View](Rotate_Array_189.md) |
 | 33 | 15-12-2026 | Plus One | #66 | Easy | Array / Carry Propagation / Reverse Traversal | [View](PlusOne66.md) |
+| 34 | 16-12-2026 | Monotonic Array | #896 | Easy | Array / Traversal / Checking array properties | [View](MonotonicArray896.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 33 |
-| Easy | 27 |
+| Total Problems Solved | 34 |
+| Easy | 28 |
 | Medium | 6 |
 | Hard | 0 |
