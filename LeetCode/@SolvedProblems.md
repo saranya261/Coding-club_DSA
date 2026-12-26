@@ -46,12 +46,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 38 | 17-12-2026 | Height Checker | #1051 | Easy | Array / Sorting | [View](HeightChecker1051.md) |
 | 39 | 17-12-2026 | Sign of the Product of an Array | #1822 | Easy | Array / Traversal / Checking Array Properties | [View](SignOfProductOfArray1822.md) |
 | 40 | 25-12-2026 | Maximum Product of Three Numbers | #628 | Easy | Array / Sorting / Checking Array Properties | [View](MaximumProductOfThreeNumbers628.md) |
+| 41 | 26-12-2026 | Maximum Product Difference Between Two Pairs | #1913 | Easy | Array / Traversal / Checking Array Properties | [View](MaximumProductDifferenceBetweenTwoPairs1913.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 40 |
-| Easy | 34 |
+| Total Problems Solved | 41 |
+| Easy | 35 |
 | Medium | 6 |
 | Hard | 0 |
