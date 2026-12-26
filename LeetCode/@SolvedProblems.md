@@ -49,12 +49,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 41 | 26-12-2026 | Maximum Product Difference Between Two Pairs | #1913 | Easy | Array / Traversal / Checking Array Properties | [View](MaximumProductDifferenceBetweenTwoPairs1913.md) |
 | 42 | 26-12-2026 | Missing Number | #268 | Easy | Array / Hashing / Mathematical Sum / XOR | [View](MissingNumber268.md) |
 | 43 | 26-12-2026 | Set Mismatch | #645 | Easy | Array / Hashing / Index Marking / Mathematics | [View](SetMismatch645.md) |
+| 44 | 26-12-2026 | Single Number | #136 | Easy | Array / Hashing / XOR | [View](SingleNumber136.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 43 |
-| Easy | 37 |
+| Total Problems Solved | 44 |
+| Easy | 38 |
 | Medium | 6 |
 | Hard | 0 |
