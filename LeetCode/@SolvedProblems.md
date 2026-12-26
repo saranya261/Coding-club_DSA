@@ -47,13 +47,14 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 39 | 17-12-2026 | Sign of the Product of an Array | #1822 | Easy | Array / Traversal / Checking Array Properties | [View](SignOfProductOfArray1822.md) |
 | 40 | 25-12-2026 | Maximum Product of Three Numbers | #628 | Easy | Array / Sorting / Checking Array Properties | [View](MaximumProductOfThreeNumbers628.md) |
 | 41 | 26-12-2026 | Maximum Product Difference Between Two Pairs | #1913 | Easy | Array / Traversal / Checking Array Properties | [View](MaximumProductDifferenceBetweenTwoPairs1913.md) |
-| 42 | 26-12-2026 | Missing Number | #268 | Easy | Array / Sorting / Mathematical Sum / XOR | [View](MissingNumber268.md) |
+| 42 | 26-12-2026 | Missing Number | #268 | Easy | Array / Hashing / Mathematical Sum / XOR | [View](MissingNumber268.md) |
+| 43 | 26-12-2026 | Set Mismatch | #645 | Easy | Array / Hashing / Index Marking / Mathematics | [View](SetMismatch645.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 42 |
-| Easy | 36 |
+| Total Problems Solved | 43 |
+| Easy | 37 |
 | Medium | 6 |
 | Hard | 0 |
