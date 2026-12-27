@@ -50,12 +50,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 42 | 26-12-2026 | Missing Number | #268 | Easy | Array / Hashing / Mathematical Sum / XOR | [View](MissingNumber268.md) |
 | 43 | 26-12-2026 | Set Mismatch | #645 | Easy | Array / Hashing / Index Marking / Mathematics | [View](SetMismatch645.md) |
 | 44 | 26-12-2026 | Single Number | #136 | Easy | Array / Hashing / XOR | [View](SingleNumber136.md) |
+| 45 | 27-12-2026 | Advantage Shuffle | #870 | Medium | Array / Greedy / Sorting / Two Pointers | [View](AdvantageShuffle870.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 44 |
+| Total Problems Solved | 45 |
 | Easy | 38 |
-| Medium | 6 |
+| Medium | 7 |
 | Hard | 0 |
