@@ -51,12 +51,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 43 | 26-12-2026 | Set Mismatch | #645 | Easy | Array / Hashing / Index Marking / Mathematics | [View](SetMismatch645.md) |
 | 44 | 26-12-2026 | Single Number | #136 | Easy | Array / Hashing / XOR | [View](SingleNumber136.md) |
 | 45 | 27-12-2026 | Advantage Shuffle | #870 | Medium | Array / Greedy / Sorting / Two Pointers | [View](AdvantageShuffle870.md) |
+| 46 | 29-12-2026 | Top K Frequent Elements | #347 | Medium | Array / Hash Map / Frequency Counting / Sorting | [View](TopKFrequentElements347.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 45 |
+| Total Problems Solved | 46 |
 | Easy | 38 |
-| Medium | 7 |
+| Medium | 8 |
 | Hard | 0 |
