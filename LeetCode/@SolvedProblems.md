@@ -53,12 +53,13 @@ This file maintains a record of all LeetCode problems solved, along with their d
 | 45 | 27-12-2026 | Advantage Shuffle | #870 | Medium | Array / Greedy / Sorting / Two Pointers | [View](AdvantageShuffle870.md) |
 | 46 | 29-12-2026 | Top K Frequent Elements | #347 | Medium | Array / Hash Map / Frequency Counting / Sorting | [View](TopKFrequentElements347.md) |
 | 47 | 29-12-2026 | Range Sum Query - Immutable | #303 | Easy | Array / Prefix Sum / Class Design | [View](RangeSumQueryImmutable303.md) |
+| 48 | 29-12-2026 | Product of Array Except Self | #238 | Medium | Array / Prefix Sum / Suffix Product | [View](ProductOfArrayExceptSelf238.md) |
 
 ## Progress Summary
 
 | Category | Count |
 |---|---:|
-| Total Problems Solved | 47 |
+| Total Problems Solved | 48 |
 | Easy | 39 |
-| Medium | 8 |
+| Medium | 9 |
 | Hard | 0 |
